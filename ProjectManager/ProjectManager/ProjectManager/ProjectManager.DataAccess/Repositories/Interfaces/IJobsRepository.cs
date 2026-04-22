@@ -1,8 +1,8 @@
 ﻿using ProjectManager.ProjectManager.Application.Core.Models;
 
-namespace ProjectManager.ProjectManager.DataAccess.Repositories
+namespace ProjectManager.ProjectManager.DataAccess.Repositories.Interfaces
 {
-    public interface IJobRepository
+    public interface IJobsRepository
     {
         Task<int> CreateAsync(Job job);
         Task DeleteAsync(int id);

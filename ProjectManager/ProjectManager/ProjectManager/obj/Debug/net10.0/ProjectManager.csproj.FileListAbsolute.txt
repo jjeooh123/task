@@ -151,3 +151,4 @@ C:\taskproject\task1\task\ProjectManager\ProjectManager\ProjectManager\obj\Debug
 C:\taskproject\task1\task\ProjectManager\ProjectManager\ProjectManager\obj\Debug\net10.0\ProjectM.8307BD89.Up2Date
 C:\taskproject\task1\task\ProjectManager\ProjectManager\ProjectManager\obj\Debug\net10.0\ProjectManager.genruntimeconfig.cache
 C:\taskproject\task1\task\ProjectManager\ProjectManager\ProjectManager\obj\Debug\net10.0\ref\ProjectManager.dll
+C:\taskproject\task1\task\ProjectManager\ProjectManager\ProjectManager\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

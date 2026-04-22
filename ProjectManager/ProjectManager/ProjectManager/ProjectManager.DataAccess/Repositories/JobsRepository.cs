@@ -2,14 +2,15 @@
 using ProjectManager.DataAccess;
 using ProjectManager.ProjectManager.Application.Core.Models;
 using ProjectManager.ProjectManager.DataAccess.Mappers;
+using ProjectManager.ProjectManager.DataAccess.Repositories.Interfaces;
 
 namespace ProjectManager.ProjectManager.DataAccess.Repositories
 {
-    public class JobRepository : IJobRepository
+    public class JobsRepository : IJobsRepository
     {
         private ProjectManagerDbContext _context;
 
-        public JobRepository(ProjectManagerDbContext context)
+        public JobsRepository(ProjectManagerDbContext context)
         {
             _context = context;
         }
@@ -77,7 +78,11 @@ namespace ProjectManager.ProjectManager.DataAccess.Repositories
             }
             catch (DbUpdateException ex)
             {
-                throw new InvalidOperationException("1234", ex); //TODO rewrite
+                throw new InvalidOperationException("DbUpdateException", ex); //TODO rewrite
+            }
+            catch (Microsoft.Data.Sqlite.SqliteException ex)
+            {
+                throw new InvalidOperationException("Microsoft.Data.Sqlite.SqliteException", ex); //TODO rewrite
             }
 
             if (affected == 0)
