@@ -1,5 +1,5 @@
 ﻿using ProjectManager.ProjectManager.Application.Core.Models;
-using ProjectManager.ProjectManager.Presentation.Controllers.Contracts.EmployeeDTOs;
+using ProjectManager.ProjectManager.Presentation.Controllers.Contracts;
 
 namespace ProjectManager.ProjectManager.Presentation.Mappers
 {

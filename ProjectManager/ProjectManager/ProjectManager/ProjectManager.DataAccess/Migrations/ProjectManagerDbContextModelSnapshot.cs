@@ -98,6 +98,41 @@ namespace ProjectManager.Migrations
                     b.ToTable("Projects");
                 });
 
+            modelBuilder.Entity("ProjectManager.ProjectManager.DataAccess.Entities.JobEntity", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int?>("AssigneeId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("AuthorId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Commentary")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("Priority")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Status")
+                        .HasColumnType("INTEGER");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("AssigneeId");
+
+                    b.HasIndex("AuthorId");
+
+                    b.ToTable("Jobs");
+                });
+
             modelBuilder.Entity("EmployeeEntityProjectEntity", b =>
                 {
                     b.HasOne("ProjectManager.DataAccess.Entities.EmployeeEntity", null)
@@ -122,6 +157,29 @@ namespace ProjectManager.Migrations
                         .IsRequired();
 
                     b.Navigation("Manager");
+                });
+
+            modelBuilder.Entity("ProjectManager.ProjectManager.DataAccess.Entities.JobEntity", b =>
+                {
+                    b.HasOne("ProjectManager.DataAccess.Entities.EmployeeEntity", "Assignee")
+                        .WithMany("AssignedJobs")
+                        .HasForeignKey("AssigneeId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("ProjectManager.DataAccess.Entities.EmployeeEntity", "Author")
+                        .WithMany()
+                        .HasForeignKey("AuthorId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Assignee");
+
+                    b.Navigation("Author");
+                });
+
+            modelBuilder.Entity("ProjectManager.DataAccess.Entities.EmployeeEntity", b =>
+                {
+                    b.Navigation("AssignedJobs");
                 });
 #pragma warning restore 612, 618
         }

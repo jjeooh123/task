@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using ProjectManager.ProjectManager.Application.Core.Models;
 using ProjectManager.ProjectManager.Application.Services.Interfaces;
-using ProjectManager.ProjectManager.Presentation.Controllers.Contracts.ProjectDTOs;
+using ProjectManager.ProjectManager.Presentation.Controllers.Contracts;
 using ProjectManager.ProjectManager.Presentation.Mappers;
 
 namespace ProjectManager.ProjectManager.Presentation.Controllers

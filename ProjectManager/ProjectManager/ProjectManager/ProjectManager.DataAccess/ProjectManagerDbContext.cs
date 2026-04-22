@@ -25,6 +25,23 @@ namespace ProjectManager.DataAccess
             modelBuilder.Entity<EmployeeEntity>()
                 .HasIndex(x => x.Email)
                 .IsUnique();
+
+            // Job : Employees (1:1) (author)
+            modelBuilder.Entity<JobEntity>()
+                .HasOne(x => x.Author)
+                .WithMany()
+                .HasForeignKey(x => x.AuthorId)
+                .IsRequired(true)
+                .OnDelete(DeleteBehavior.Restrict);
+
+
+            // Job : Employees (N:1) (Assignee)
+            modelBuilder.Entity<JobEntity>()
+                .HasOne(x => x.Assignee)
+                .WithMany(x => x.AssignedJobs)
+                .HasForeignKey(x => x.AssigneeId)
+                .IsRequired(false)
+                .OnDelete(DeleteBehavior.SetNull);
         }
 
         public DbSet<EmployeeEntity> Employees { get; set; }

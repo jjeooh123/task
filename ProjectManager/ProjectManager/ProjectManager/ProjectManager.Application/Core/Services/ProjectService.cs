@@ -1,7 +1,7 @@
 ﻿using ProjectManager.ProjectManager.Application.Core.Models;
 using ProjectManager.ProjectManager.Application.Services.Interfaces;
 using ProjectManager.ProjectManager.DataAccess.Repositories.Interfaces;
-using ProjectManager.ProjectManager.Presentation.Controllers.Contracts.ProjectDTOs;
+using ProjectManager.ProjectManager.Presentation.Controllers.Contracts;
 
 namespace ProjectManager.ProjectManager.Application.Services
 {
