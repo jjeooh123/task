@@ -14,6 +14,7 @@ namespace ProjectManager.ProjectManager.Presentation.Mappers
                 Id = id,
                 AuthorId = createDTO.AuthorId,
                 AssigneeId = createDTO.AssigneeId,
+                Name = createDTO.Name,
                 Status = createDTO.Status,
                 Commentary = createDTO.Commentary,
                 Priority = createDTO.Priority
@@ -28,6 +29,7 @@ namespace ProjectManager.ProjectManager.Presentation.Mappers
                 Id = domain.Id,
                 AuthorId = domain.AuthorId,
                 AssigneeId = domain.AssigneeId,
+                Name = domain.Name,
                 Status = domain.Status,
                 Commentary = domain.Commentary,
                 Priority = domain.Priority

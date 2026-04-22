@@ -14,6 +14,10 @@ namespace ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDT
         public int AssigneeId { get; set; }
 
         [Required]
+        [MaxLength(200)]
+        public string Name { get; set; }
+
+        [Required]
         [EnumDataType(typeof(JobStatus))]
         public JobStatus Status { get; set; }
 

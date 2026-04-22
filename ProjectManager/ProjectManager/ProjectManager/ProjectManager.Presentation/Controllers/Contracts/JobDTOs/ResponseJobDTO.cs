@@ -10,6 +10,8 @@ namespace ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDT
 
         public int? AssigneeId { get; set; }
 
+        public string Name { get; set; }
+
         public JobStatus Status { get; set; }
 
         public string Commentary { get; set; }

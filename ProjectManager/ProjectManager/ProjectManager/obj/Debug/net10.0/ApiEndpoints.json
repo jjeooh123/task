@@ -135,6 +135,115 @@
     ]
   },
   {
+    "ContainingType": "ProjectManager.ProjectManager.Presentation.Controllers.JobController",
+    "Method": "GetJobs",
+    "RelativePath": "Job",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDTOs.ResponseJobDTO, ProjectManager, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ProjectManager.ProjectManager.Presentation.Controllers.JobController",
+    "Method": "CreateJob",
+    "RelativePath": "Job",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDTOs.CreateJobDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Int32",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ProjectManager.ProjectManager.Presentation.Controllers.JobController",
+    "Method": "GetJob",
+    "RelativePath": "Job/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDTOs.ResponseJobDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ProjectManager.ProjectManager.Presentation.Controllers.JobController",
+    "Method": "UpdateJob",
+    "RelativePath": "Job/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDTOs.CreateJobDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProjectManager.ProjectManager.Presentation.Controllers.JobController",
+    "Method": "DeleteJob",
+    "RelativePath": "Job/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ProjectManager.ProjectManager.Presentation.Controllers.ProjectsController",
     "Method": "GetProjects",
     "RelativePath": "Projects",
