@@ -1,6 +1,6 @@
 ﻿using ProjectManager.ProjectManager.Application.Core.Models;
 
-namespace ProjectManager.ProjectManager.Application.Core.Services
+namespace ProjectManager.ProjectManager.Application.Core.Services.Interfaces
 {
     public interface IJobService
     {

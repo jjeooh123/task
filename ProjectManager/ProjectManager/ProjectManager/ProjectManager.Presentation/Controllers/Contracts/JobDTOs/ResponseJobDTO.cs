@@ -8,7 +8,7 @@ namespace ProjectManager.ProjectManager.Presentation.Controllers.Contracts.JobDT
 
         public int AuthorId { get; set; }
 
-        public int AssigneeId { get; set; }
+        public int? AssigneeId { get; set; }
 
         public JobStatus Status { get; set; }
 
