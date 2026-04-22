@@ -2594,11 +2594,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\пользователь_1\\Desktop\\АРХИВ\\task\\ProjectManager\\ProjectManager\\ProjectManager\\ProjectManager.csproj",
+      "projectUniqueName": "C:\\taskproject\\task1\\task\\ProjectManager\\ProjectManager\\ProjectManager\\ProjectManager.csproj",
       "projectName": "ProjectManager",
-      "projectPath": "C:\\Users\\пользователь_1\\Desktop\\АРХИВ\\task\\ProjectManager\\ProjectManager\\ProjectManager\\ProjectManager.csproj",
+      "projectPath": "C:\\taskproject\\task1\\task\\ProjectManager\\ProjectManager\\ProjectManager\\ProjectManager.csproj",
       "packagesPath": "C:\\Users\\пользователь_1\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\пользователь_1\\Desktop\\АРХИВ\\task\\ProjectManager\\ProjectManager\\ProjectManager\\obj\\",
+      "outputPath": "C:\\taskproject\\task1\\task\\ProjectManager\\ProjectManager\\ProjectManager\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

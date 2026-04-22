@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/7VjZLVjqHs=",
+  "dgSpecHash": "gRx5zF43wLk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\пользователь_1\\Desktop\\АРХИВ\\task\\ProjectManager\\ProjectManager\\Tests\\Tests.csproj",
+  "projectFilePath": "C:\\taskproject\\task1\\task\\ProjectManager\\ProjectManager\\Tests\\Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\пользователь_1\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\пользователь_1\\.nuget\\packages\\microsoft.aspnetcore.mvc.testing\\10.0.6\\microsoft.aspnetcore.mvc.testing.10.0.6.nupkg.sha512",

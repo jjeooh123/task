@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "W4dQxK45Qdo=",
+  "dgSpecHash": "Atr/5OEbXKA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\пользователь_1\\Desktop\\АРХИВ\\task\\ProjectManager\\ProjectManager\\ProjectManager\\ProjectManager.csproj",
+  "projectFilePath": "C:\\taskproject\\task1\\task\\ProjectManager\\ProjectManager\\ProjectManager\\ProjectManager.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\пользователь_1\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\пользователь_1\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",

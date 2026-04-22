@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using ProjectManager.DataAccess.Entities;
+using ProjectManager.ProjectManager.DataAccess.Entities;
 
 namespace ProjectManager.DataAccess
 {
@@ -24,10 +25,28 @@ namespace ProjectManager.DataAccess
             modelBuilder.Entity<EmployeeEntity>()
                 .HasIndex(x => x.Email)
                 .IsUnique();
+
+            // Job : Employees (1:1) (author)
+            modelBuilder.Entity<JobEntity>()
+                .HasOne(x => x.Author)
+                .WithMany()
+                .HasForeignKey(x => x.AuthorId)
+                .IsRequired(true)
+                .OnDelete(DeleteBehavior.Restrict);
+
+
+            // Job : Employees (N:1) (Assignee)
+            modelBuilder.Entity<JobEntity>()
+                .HasOne(x => x.Assignee)
+                .WithMany(x => x.AssignedJobs)
+                .HasForeignKey(x => x.AssigneeId)
+                .IsRequired(false)
+                .OnDelete(DeleteBehavior.SetNull);
         }
 
         public DbSet<EmployeeEntity> Employees { get; set; }
         public DbSet<ProjectEntity> Projects { get; set; }
+        public DbSet<JobEntity> Jobs { get; set; }
 
     }
 }
