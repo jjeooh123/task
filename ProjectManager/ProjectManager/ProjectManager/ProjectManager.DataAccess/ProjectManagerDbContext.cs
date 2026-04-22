@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using ProjectManager.DataAccess.Entities;
+using ProjectManager.ProjectManager.DataAccess.Entities;
 
 namespace ProjectManager.DataAccess
 {
@@ -28,6 +29,7 @@ namespace ProjectManager.DataAccess
 
         public DbSet<EmployeeEntity> Employees { get; set; }
         public DbSet<ProjectEntity> Projects { get; set; }
+        public DbSet<JobEntity> Jobs { get; set; }
 
     }
 }
