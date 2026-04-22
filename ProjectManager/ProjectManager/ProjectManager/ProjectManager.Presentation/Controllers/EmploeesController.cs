@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using ProjectManager.ProjectManager.Application.Services.Interfaces;
-using ProjectManager.ProjectManager.Presentation.Controllers.Contracts;
+using ProjectManager.ProjectManager.Presentation.Controllers.Contracts.EmployeeDTOs;
 using ProjectManager.ProjectManager.Presentation.Mappers;
 using System.Net;
 

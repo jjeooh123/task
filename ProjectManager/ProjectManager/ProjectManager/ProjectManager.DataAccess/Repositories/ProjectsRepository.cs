@@ -3,7 +3,7 @@ using ProjectManager.DataAccess.Entities;
 using ProjectManager.ProjectManager.Application.Core.Models;
 using ProjectManager.ProjectManager.DataAccess.Mappers;
 using ProjectManager.ProjectManager.DataAccess.Repositories.Interfaces;
-using ProjectManager.ProjectManager.Presentation.Controllers.Contracts;
+using ProjectManager.ProjectManager.Presentation.Controllers.Contracts.ProjectDTOs;
 
 namespace ProjectManager.DataAccess.Repositories
 {
